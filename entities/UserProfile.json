@@ -1,0 +1,60 @@
+{
+  "name": "UserProfile",
+  "type": "object",
+  "properties": {
+    "display_name": {
+      "type": "string"
+    },
+    "bio": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string",
+      "enum": [
+        "student",
+        "hobbyist",
+        "professional",
+        "mentor"
+      ],
+      "default": "hobbyist"
+    },
+    "skills": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "User's skills"
+    },
+    "location": {
+      "type": "string"
+    },
+    "avatar_url": {
+      "type": "string"
+    },
+    "social_links": {
+      "type": "object",
+      "properties": {
+        "github": {
+          "type": "string"
+        },
+        "linkedin": {
+          "type": "string"
+        },
+        "website": {
+          "type": "string"
+        }
+      }
+    },
+    "projects_count": {
+      "type": "number",
+      "default": 0
+    },
+    "looking_for_projects": {
+      "type": "boolean",
+      "default": true
+    }
+  },
+  "required": [
+    "display_name"
+  ]
+}
